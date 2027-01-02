@@ -1,2 +1,2 @@
-fastapi==0.170.1
+fastapi==0.170.2
 uvicorn==0.58.0
